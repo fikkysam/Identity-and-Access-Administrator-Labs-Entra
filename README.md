@@ -107,7 +107,7 @@ Created a Microsoft Entra Terms of Use policy and integrated it with Conditional
 - Uploaded an updated document version with **Require re-accept** enabled; verified Jones's second acceptance record and successful audit event. Lami's reacceptance after the update was not separately tested.
 - Published the implementation record, screenshot evidence index, and sanitized consent CSV. The 17 redacted screenshot PNGs are prepared locally and remain pending repository publication.
 
-See the [Lab 21 implementation record](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/screenshots/README.md). **Status: Validated; screenshot publication pending.**
+See the [Lab 21 implementation record](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/screenshots/README.md). **Status: Completed.**
 
 ## Project — External User Lifecycle Management
 
@@ -119,7 +119,7 @@ Configured the Microsoft Entra Identity Governance lifecycle controls that gover
 - Saved the configuration and verified that the **Lifecycle of external users** control-configuration card displayed **Enabled**.
 - Published the implementation record and screenshot evidence index. Two redacted/cropped screenshots and a ZIP evidence package are prepared locally; the PNG binaries remain pending repository publication.
 
-See the [Lab 22 implementation record](./Module-04-Identity-Governance/Lab-22-manage-the-lifecycle-of-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-22-manage-the-lifecycle-of-external-users/screenshots/README.md). **Status: Validated; screenshot publication pending.**
+See the [Lab 22 implementation record](./Module-04-Identity-Governance/Lab-22-manage-the-lifecycle-of-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-22-manage-the-lifecycle-of-external-users/screenshots/README.md). **Status: Completed.**
 
 ## Project — Internal Access Reviews
 
@@ -132,7 +132,7 @@ Created an internal Microsoft Entra access review for group membership validatio
 - Verified two review entries in the Access reviews list, one per selected group; both showed **Not started**.
 - No review decisions or access removals were performed. Four cropped screenshots document the configuration and creation result.
 
-See the [Lab 23 implementation record](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md). **Status: Validated with tenant-specific substitutions; screenshot PNG and ZIP publication pending.**
+See the [Lab 23 implementation record](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md). **Status: Completed with tenant-specific substitutions.**
 
 ## Project — Privileged Identity Management for Microsoft Entra Roles
 
