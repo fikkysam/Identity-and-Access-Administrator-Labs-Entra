@@ -30,4 +30,3 @@ The test identity **jones** was used intentionally. The assignment was at **Dire
 
 ## Package publication status
 
-The renumbered ZIP archive is prepared locally and contains these 8 screenshots plus this evidence index. The individual PNG binaries are not yet committed to this GitHub folder.
