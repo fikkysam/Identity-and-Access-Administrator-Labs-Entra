@@ -1,4 +1,4 @@
-# Lab 23 – Screenshot Evidence
+# Lab 23 – Creating Access Reviews for Internal and External Users
 
 Evidence for **Creating Access Reviews for Internal and External Users**. Screenshots are cropped to the Microsoft Entra admin center work area.
 
@@ -16,3 +16,8 @@ Evidence for **Creating Access Reviews for Internal and External Users**. Screen
 - The created review entries are visible in the portal and show `Not started`.
 - The configured duration was 3 days. The wizard was set up for annual recurrence per the lab procedure, but the final list view does not expose the recurrence value, so that setting is not claimed as independently re-verified after creation.
 - No review decisions or access removals were performed; this exercise validated review creation only.
+
+
+## Completion
+
+**Status: Completed.** Two access review entries were created and verified in Microsoft Entra, and all four evidence PNG screenshots are published at the lab folder root. The screenshots subfolder contains the evidence index. The reviews remained Not started; no review decisions or access removals were performed, as the completed exercise scope was review creation and validation.
