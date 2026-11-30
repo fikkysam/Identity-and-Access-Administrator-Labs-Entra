@@ -133,7 +133,7 @@ Created an internal Microsoft Entra access review for group membership validatio
 - Verified two review entries in the Access reviews list, one per selected group; both showed **Not started**.
 - No review decisions or access removals were performed. Four cropped screenshots document the configuration and creation result.
 
-See the [Lab 23 implementation record](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md). **Status: Completed with tenant-specific substitutions.**
+See the [Lab 23 implementation record](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md). **Status: Validated with tenant-specific substitutions; screenshot PNG and ZIP publication pending.**
 
 ## Documentation
 - [Architecture](./ARCHITECTURE.md)
