@@ -18,3 +18,7 @@ See the individual lab folders for Microsoft instructions and implementation rec
 ## Lab 22 – Manage the Lifecycle of External Users
 
 [Implementation record](./Lab-22-manage-the-lifecycle-of-external-users/README.md) documents the external-user lifecycle controls: remove external users, block sign-in after the final access-package assignment ends, and set the removal delay to zero days. The saved configuration was verified as **Enabled**. The screenshot evidence index is included; PNG binaries are prepared locally and remain pending repository publication.
+
+## Lab 23 – Creating Access Reviews for Internal and External Users
+
+[Implementation record](./Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) documents creation of two internal group access reviews using the Resource review template, Lami as reviewer, a 3-day duration, and annual recurrence. The requested sample group and reviewer were unavailable, so tenant-available alternatives were used. Both created review entries were verified as **Not started**. See the lab's [screenshot evidence index](./Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md).
