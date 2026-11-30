@@ -1,6 +1,6 @@
 # Lab Progress Tracker
 
-**Overall status:** 19 / 26 completed  
+**Overall status:** 17 / 26 completed  
 **Status definitions:** Planned → In Progress → Implemented → Validated → Completed
 
 A lab is counted as completed after its implementation or documented adaptation has been tested and its outcome validated. Evidence publication status is recorded separately where applicable.
@@ -41,5 +41,5 @@ A lab is counted as completed after its implementation or documented adaptation 
 - Lab 12 redacted screenshot evidence is published in the lab's `screenshots/` folder; README and evidence checklist updated.
 - Lab 17 SAML screenshots were reviewed in the guided conversation; sanitized PNG files still need to be added to the Lab 17 screenshots folder. The recovery-code screenshot must not be published.
 - Lab 18 enterprise application screenshots were reviewed in the guided conversation and indexed in the Lab 18 screenshot README; PNG binaries still need to be uploaded to GitHub.
-- Lab 19 admin-consent exercise completed; all three screenshot PNGs are now published in the Lab 19 `screenshots/` folder and indexed in its README.\n
+- Lab 19 admin-consent exercise completed; all three screenshot PNGs are now published in the Lab 19 `screenshots/` folder and indexed in its README.
 - Lab 20 catalog exercise completed and documented. A 12-image screenshot folder and ZIP archive were prepared locally; the screenshot evidence index is published in GitHub, while the PNG binaries remain local and are not yet committed to the repository.
