@@ -14,7 +14,6 @@ See the individual lab folders for Microsoft instructions and implementation rec
 
 [Implementation record](./Lab-21-add-terms-of-use-and-acceptance-reporting/README.md) documents Terms of Use creation, Conditional Access integration, acceptance by Jones and Lami, consent reporting, audit events, My Account review, and updated-document reacceptance testing with Jones. The 17-image redacted evidence index and sanitized consent export are included. Screenshot PNG binaries are prepared locally and remain pending repository publication.
 
-
 ## Lab 22 – Manage the Lifecycle of External Users
 
 [Implementation record](./Lab-22-manage-the-lifecycle-of-external-users/README.md) documents the external-user lifecycle controls: remove external users, block sign-in after the final access-package assignment ends, and set the removal delay to zero days. The saved configuration was verified as **Enabled**. The screenshot evidence index is included; PNG binaries are prepared locally and remain pending repository publication.
@@ -22,3 +21,7 @@ See the individual lab folders for Microsoft instructions and implementation rec
 ## Lab 23 – Creating Access Reviews for Internal and External Users
 
 [Implementation record](./Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) documents creation of two internal group access reviews using the Resource review template, Lami as reviewer, a 3-day duration, and annual recurrence. The requested sample group and reviewer were unavailable, so tenant-available alternatives were used. Both created review entries were verified as **Not started**. The screenshot index is published; PNG binaries and the ZIP archive are prepared locally and pending repository upload. See the lab's [screenshot evidence index](./Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md).
+
+## Lab 24 – Configure Privileged Identity Management for Microsoft Entra Roles
+
+[Implementation record](./Lab-24-configure-privileged-identity-management-for-microsoft-entra-roles/README.md) documents the Compliance Administrator role settings, the intentional use of **jones** as the test identity, permanent eligible assignment, two-hour activation request, administrator approval, Activated state verification, and final assignment removal. The screenshot evidence index is published in the lab's [screenshots folder](./Lab-24-configure-privileged-identity-management-for-microsoft-entra-roles/screenshots/README.md). **Status: Completed.**
