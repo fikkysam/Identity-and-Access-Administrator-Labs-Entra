@@ -109,7 +109,6 @@ Created a Microsoft Entra Terms of Use policy and integrated it with Conditional
 
 See the [Lab 21 implementation record](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/screenshots/README.md). **Status: Validated; screenshot publication pending.**
 
-
 ## Project — External User Lifecycle Management
 
 Configured the Microsoft Entra Identity Governance lifecycle controls that govern external users invited through access-package requests after their final access-package assignment ends.
@@ -134,6 +133,19 @@ Created an internal Microsoft Entra access review for group membership validatio
 - No review decisions or access removals were performed. Four cropped screenshots document the configuration and creation result.
 
 See the [Lab 23 implementation record](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md). **Status: Validated with tenant-specific substitutions; screenshot PNG and ZIP publication pending.**
+
+## Project — Privileged Identity Management for Microsoft Entra Roles
+
+Configured and validated PIM for the **Compliance Administrator** directory role using **jones** as the intentional test identity.
+
+- Reviewed the role's assignment and notification settings.
+- Created a permanent eligible Compliance Administrator assignment for jones at Directory scope.
+- Submitted a **two-hour** activation request with justification from jones's My roles experience.
+- Reviewed and approved the activation request as the administrator.
+- Verified that the role appeared under Active assignments with state **Activated** and a time-limited end time.
+- Removed jones's eligible assignment and refreshed the role assignment view; no eligible or active assignment remained.
+
+See the [Lab 24 implementation record](./Module-04-Identity-Governance/Lab-24-configure-privileged-identity-management-for-microsoft-entra-roles/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-24-configure-privileged-identity-management-for-microsoft-entra-roles/screenshots/README.md). **Status: Completed.**
 
 ## Documentation
 - [Architecture](./ARCHITECTURE.md)
