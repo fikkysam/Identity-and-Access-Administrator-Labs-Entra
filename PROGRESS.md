@@ -1,6 +1,6 @@
 # Lab Progress Tracker
 
-**Overall status:** 17 / 26 completed  
+**Overall status:** 18 / 26 completed  
 **Status definitions:** Planned → In Progress → Implemented → Validated → Completed
 
 A lab is counted as completed after its implementation or documented adaptation has been tested and its outcome validated. Evidence publication status is recorded separately where applicable.
@@ -28,7 +28,7 @@ A lab is counted as completed after its implementation or documented adaptation 
 | 19 | Grant Tenant-Wide Admin Consent to an Application | Completed (admin consent completed through App registrations and Enterprise apps for Demo app; confirmed by user) |
 | 20 | Create and Manage a Catalog of Resources in Microsoft Entra Entitlement Management | Completed (Marketing catalog created and enabled; resources added; Debbie O verified as catalog owner; weekly guest access review created with auto-apply and remove-access settings; catalog retained) |
 | 21 | Add Terms of Use and Acceptance Reporting | Validated (Terms of Use created; Conditional Access prompt and acceptance verified for Jones and Lami; consent report and audit logs reviewed; updated-document reacceptance verified for Jones; redacted screenshot binaries prepared locally, repository publication pending) |
-| 22 | Manage the Lifecycle of External Users in Microsoft Entra Identity Governance Settings | Planned |
+| 22 | Manage the Lifecycle of External Users in Microsoft Entra Identity Governance Settings | Validated (both lifecycle controls enabled; removal delay set to 0 days; saved state verified in Control configurations; screenshot PNG publication pending) |
 | 23 | Creating Access Reviews for Internal and External Users | Planned |
 | 24 | Configure Privileged Identity Management for Microsoft Entra Roles | Planned |
 | 25 | Microsoft Sentinel Kusto Queries for Microsoft Entra Data Sources | Planned |
@@ -44,3 +44,5 @@ A lab is counted as completed after its implementation or documented adaptation 
 - Lab 19 admin-consent exercise completed; all three screenshot PNGs are now published in the Lab 19 `screenshots/` folder and indexed in its README.
 - Lab 20 catalog exercise completed and documented. A 12-image screenshot folder and ZIP archive were prepared locally; the screenshot evidence index is published in GitHub, while the PNG binaries remain local and are not yet committed to the repository.
 - Lab 21 Terms of Use exercise validated. The implementation README, screenshot evidence index, and sanitized consent CSV are published. A ZIP containing 17 redacted PNGs and the evidence index is prepared locally; screenshot PNG binaries are pending repository publication.
+
+- Lab 22 external-user lifecycle settings saved and verified as Enabled. Two cropped evidence screenshots and a ZIP archive are prepared locally; PNG binaries remain pending repository publication.
