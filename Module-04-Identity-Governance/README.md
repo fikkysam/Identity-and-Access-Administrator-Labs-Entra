@@ -5,6 +5,11 @@
 This module covers entitlement management catalogs, Terms of Use, external user lifecycle, access reviews, PIM for Microsoft Entra roles, Microsoft Sentinel Kusto queries, and Identity Secure Score.
 
 See the individual lab folders for Microsoft instructions and implementation records.
+
 ## Lab 20 – Create and Manage a Catalog of Resources
 
 [Implementation record](./Lab-20-create-and-manage-a-catalog/README.md) documents the Marketing catalog, resource onboarding, catalog owner verification, and recurring guest-user access review. The screenshots evidence index is in the lab's `screenshots/` folder.
+
+## Lab 21 – Add Terms of Use and Acceptance Reporting
+
+[Implementation record](./Lab-21-add-terms-of-use-and-acceptance-reporting/README.md) documents Terms of Use creation, Conditional Access integration, acceptance by Jones and Lami, consent reporting, audit events, My Account review, and updated-document reacceptance testing with Jones. The 17-image redacted evidence index and sanitized consent export are included. Screenshot PNG binaries are prepared locally and remain pending repository publication.
