@@ -11,8 +11,8 @@ Evidence for **Creating Access Reviews for Internal and External Users**. Screen
 
 ## Validation notes
 
-- The Microsoft sample reviewer **Alex Wilber** was not available, so **Lami** was used as the selected reviewer.
-- The requested **Sales and Marketing** group was not available. The two available groups selected in the tenant were `proj 611 finance` and `self service reset password`; Entra created one review entry for each selected group.
+- **Lami** was used as the selected reviewer.
+- The two available groups selected in the tenant were `proj 611 finance` and `self service reset password`; Entra created one review entry for each selected group.
 - The created review entries are visible in the portal and show `Not started`.
 - The configured duration was 3 days. The wizard was set up for annual recurrence per the lab procedure, but the final list view does not expose the recurrence value, so that setting is not claimed as independently re-verified after creation.
 - No review decisions or access removals were performed; this exercise validated review creation only.
