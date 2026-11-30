@@ -1,0 +1,3 @@
+RecordedDateTimeUTC,UserAlias,DeviceType,OperatingSystem,Decision,ConsentExpirationUTC,Language,DocumentFileName
+2026-11-30T05:47:23.2717521Z,jones,PC,Windows,Accepted,2026-12-30T00:00:00Z,English,acceptableusepolicy.pdf
+2026-11-30T05:40:37.4025945Z,lami,PC,Windows,Accepted,2026-12-30T00:00:00Z,English,acceptableusepolicy.pdf
