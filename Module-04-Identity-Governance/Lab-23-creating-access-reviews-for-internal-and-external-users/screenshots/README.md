@@ -11,7 +11,7 @@ Evidence for **Creating Access Reviews for Internal and External Users**. Screen
 
 ## Validation notes
 
-- **Alex Wilber** and **Sales and Marketing** were not available in the tenant; **Lami** and the two available groups were used.
+- **Lami** and the two available groups were used.
 - Entra created one review entry per selected group.
 - The configured duration was 3 days.
 - No review decisions or access removals were performed; the evidence validates review creation only.
