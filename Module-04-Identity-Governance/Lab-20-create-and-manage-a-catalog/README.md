@@ -115,4 +115,4 @@ Created and configured the Marketing catalog, added available resources, verifie
 
 ## Screenshot evidence
 
-See the [screenshots evidence index](./screenshots/README.md). Screenshot binaries should be published in this folder; the index records the evidence set.
+See the [screenshots evidence index](./screenshots/README.md). A 12-image screenshot folder and ZIP archive have been prepared locally. The GitHub screenshots folder currently contains the evidence index; the PNG binaries have not yet been committed to GitHub.
