@@ -38,4 +38,4 @@ See the [screenshot evidence index](./screenshots/README.md). Four cropped scree
 
 ## Outcome
 
-**Completed with tenant-specific substitutions.** The access review creation workflow was executed and the resulting two review entries were verified in Microsoft Entra.
+**Validated with tenant-specific substitutions.** The implementation and evidence index are published; the four PNG files and ZIP archive are prepared locally and remain pending binary upload to GitHub. The access review creation workflow was executed and the resulting two review entries were verified in Microsoft Entra.
