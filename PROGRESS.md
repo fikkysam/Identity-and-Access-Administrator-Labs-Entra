@@ -27,7 +27,7 @@ A lab is counted as completed after its implementation or documented adaptation 
 | 18 | Configure an Enterprise App | Completed (GitHub Enterprise Cloud – Enterprise Account created in Entra; Debbie O and administrator account assigned; both assignments verified in Users and groups) |
 | 19 | Grant Tenant-Wide Admin Consent to an Application | Completed (admin consent completed through App registrations and Enterprise apps for Demo app; confirmed by user) |
 | 20 | Create and Manage a Catalog of Resources in Microsoft Entra Entitlement Management | Completed (Marketing catalog created and enabled; resources added; Debbie O verified as catalog owner; weekly guest access review created with auto-apply and remove-access settings; catalog retained) |
-| 21 | Add Terms of Use and Acceptance Reporting | Planned |
+| 21 | Add Terms of Use and Acceptance Reporting | Validated (Terms of Use created; Conditional Access prompt and acceptance verified for Jones and Lami; consent report and audit logs reviewed; updated-document reacceptance verified for Jones; redacted screenshot binaries prepared locally, repository publication pending) |
 | 22 | Manage the Lifecycle of External Users in Microsoft Entra Identity Governance Settings | Planned |
 | 23 | Creating Access Reviews for Internal and External Users | Planned |
 | 24 | Configure Privileged Identity Management for Microsoft Entra Roles | Planned |
@@ -43,3 +43,4 @@ A lab is counted as completed after its implementation or documented adaptation 
 - Lab 18 enterprise application screenshots were reviewed in the guided conversation and indexed in the Lab 18 screenshot README; PNG binaries still need to be uploaded to GitHub.
 - Lab 19 admin-consent exercise completed; all three screenshot PNGs are now published in the Lab 19 `screenshots/` folder and indexed in its README.
 - Lab 20 catalog exercise completed and documented. A 12-image screenshot folder and ZIP archive were prepared locally; the screenshot evidence index is published in GitHub, while the PNG binaries remain local and are not yet committed to the repository.
+- Lab 21 Terms of Use exercise validated. The implementation README, screenshot evidence index, and sanitized consent CSV are published. A ZIP containing 17 redacted PNGs and the evidence index is prepared locally; screenshot PNG binaries are pending repository publication.
