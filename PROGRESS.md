@@ -1,6 +1,6 @@
 # Lab Progress Tracker
 
-**Overall status:** 19 / 26 completed  
+**Overall status:** 20 / 26 completed  
 **Status definitions:** Planned → In Progress → Implemented → Validated → Completed
 
 A lab is counted as completed after its implementation or documented adaptation has been tested and its outcome validated. Evidence publication status is recorded separately where applicable.
@@ -32,7 +32,7 @@ A lab is counted as completed after its implementation or documented adaptation 
 | 23 | Creating Access Reviews for Internal and External Users | Validated (two group review entries created and verified; Lami and available tenant groups substituted; screenshot PNG and ZIP publication pending) |
 | 24 | Configure Privileged Identity Management for Microsoft Entra Roles | Completed (jones eligible assignment created; two-hour activation requested and approved; Activated state verified; assignment removed; no eligible or active assignment remained) |
 | 25 | Microsoft Sentinel Kusto Queries for Microsoft Entra Data Sources | Planned |
-| 26 | Monitor and Manage Security Posture with Identity Secure Score | Planned |
+| 26 | Monitor and Manage Security Posture with Identity Secure Score | Completed (56.64% score reviewed; user-risk Conditional Access policy created and verified in Report-only mode) |
 
 ## Evidence publication
 
