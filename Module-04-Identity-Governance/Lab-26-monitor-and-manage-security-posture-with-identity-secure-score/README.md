@@ -67,7 +67,7 @@ The administrator account was excluded because it is the MOD Administrator accou
 
 ## Evidence
 
-See [screenshots/README.md](./screenshots/README.md) for the evidence index. Screenshot image files should be added to this folder after redaction and local evidence packaging.
+See [screenshots/README.md](./screenshots/README.md) for the eight-image evidence index. The eight redacted PNG screenshots are packaged in the local evidence archive `Lab-26-Identity-Secure-Score-Screenshots.zip`; the binary PNG files and ZIP are not uploaded to this repository.
 
 ## Security considerations and limitations
 
