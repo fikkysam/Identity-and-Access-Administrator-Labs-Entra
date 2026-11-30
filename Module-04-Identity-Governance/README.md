@@ -13,3 +13,8 @@ See the individual lab folders for Microsoft instructions and implementation rec
 ## Lab 21 – Add Terms of Use and Acceptance Reporting
 
 [Implementation record](./Lab-21-add-terms-of-use-and-acceptance-reporting/README.md) documents Terms of Use creation, Conditional Access integration, acceptance by Jones and Lami, consent reporting, audit events, My Account review, and updated-document reacceptance testing with Jones. The 17-image redacted evidence index and sanitized consent export are included. Screenshot PNG binaries are prepared locally and remain pending repository publication.
+
+
+## Lab 22 – Manage the Lifecycle of External Users
+
+[Implementation record](./Lab-22-manage-the-lifecycle-of-external-users/README.md) documents the external-user lifecycle controls: remove external users, block sign-in after the final access-package assignment ends, and set the removal delay to zero days. The saved configuration was verified as **Enabled**. The screenshot evidence index is included; PNG binaries are prepared locally and remain pending repository publication.
