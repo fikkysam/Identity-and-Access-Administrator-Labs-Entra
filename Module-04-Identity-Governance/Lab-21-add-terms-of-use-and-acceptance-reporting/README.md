@@ -1,7 +1,7 @@
 # Lab 21 – Add Terms of Use and Acceptance Reporting
 
 **Module:** 04 – Identity Governance  
-**Status:** Validated – screenshot binaries prepared locally; repository publication pending  
+**Status:** Completed  
 **Terms of Use name:** Use agreement  
 **Language:** English  
 **Display name:** Oluwafikayo
@@ -145,12 +145,12 @@ After the update, Jones was prompted to review and accept the Terms of Use again
 - [x] Review editable Terms of Use settings.
 - [x] Upload an updated document version with reacceptance enabled.
 - [x] Verify Jones's updated acceptance and audit event.
-- [ ] Publish the 17 redacted screenshot PNGs to this repository.
+- [x] Publish the 17 redacted screenshot PNGs to this repository.
 
 ## Exercise summary
 
-Created and configured a Terms of Use policy, integrated it with Conditional Access, validated acceptance by two tenant test users, reviewed consent reporting and audit logs, inspected the My Account experience, and tested document-version reacceptance with Jones. The implementation and validation are complete; publication of the screenshot PNG binaries remains outstanding.
+Created and configured a Terms of Use policy, integrated it with Conditional Access, validated acceptance by two tenant test users, reviewed consent reporting and audit logs, inspected the My Account experience, and tested document-version reacceptance with Jones. All 17 redacted PNG screenshots are published in the repository. **Status: Completed.**
 
 ## Screenshot evidence
 
-See the [screenshot evidence index](./screenshots/README.md). The 17 redacted PNGs and a ZIP archive have been prepared locally. The PNG binaries still need to be uploaded to the repository before the lab can be marked **Completed** under this repository's evidence-publication policy.
+See the [screenshot evidence index](./screenshots/README.md). All 17 redacted PNGs are published in this repository.
