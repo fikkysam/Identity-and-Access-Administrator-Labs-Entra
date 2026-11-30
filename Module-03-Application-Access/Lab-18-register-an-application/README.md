@@ -1,9 +1,8 @@
 # Lab 18 – Register an Application
 
-**Source exercise:** Microsoft SC-300 – “Lab 19: Register an application”  
-**Personal roadmap number:** Lab 18  
+**Source exercise:** : Register an application”  
 **Platform:** Microsoft Entra admin center  
-**Estimated source duration:** 30 minutes
+
 
 ## Objective
 
@@ -67,5 +66,3 @@ See [screenshots](./screenshots/README.md) for the evidence index.
 - Apply least privilege through a custom Microsoft Entra directory role.
 
 ## Source
-
-Microsoft SC-300 Identity and Access Administrator learning lab, “Lab 19 – Register an application” (personal roadmap: Lab 18).
