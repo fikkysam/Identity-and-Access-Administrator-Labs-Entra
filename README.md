@@ -122,6 +122,19 @@ Configured the Microsoft Entra Identity Governance lifecycle controls that gover
 
 See the [Lab 22 implementation record](./Module-04-Identity-Governance/Lab-22-manage-the-lifecycle-of-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-22-manage-the-lifecycle-of-external-users/screenshots/README.md). **Status: Validated; screenshot publication pending.**
 
+## Project — Internal Access Reviews
+
+Created an internal Microsoft Entra access review for group membership validation.
+
+- Used the Resource review template and selected **Teams + Groups** with **All users** scope.
+- The requested **Sales and Marketing** group was not available; selected the two available groups **proj 611 finance** and **self service reset password** instead.
+- The requested reviewer **Alex Wilber** was not available; selected **Lami** as the reviewer.
+- Configured a 3-day review duration and annual recurrence in the wizard, retained the default review settings, and created **Access Review Test**.
+- Verified two review entries in the Access reviews list, one per selected group; both showed **Not started**.
+- No review decisions or access removals were performed. Four cropped screenshots document the configuration and creation result.
+
+See the [Lab 23 implementation record](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md). **Status: Completed with tenant-specific substitutions.**
+
 ## Documentation
 - [Architecture](./ARCHITECTURE.md)
 - [Progress tracker](./PROGRESS.md)
