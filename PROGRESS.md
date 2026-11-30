@@ -46,3 +46,4 @@ A lab is counted as completed after its implementation or documented adaptation 
 - Lab 21 Terms of Use exercise validated. The implementation README, screenshot evidence index, and sanitized consent CSV are published. A ZIP containing 17 redacted PNGs and the evidence index is prepared locally; screenshot PNG binaries are pending repository publication.
 
 - Lab 22 external-user lifecycle settings saved and verified as Enabled. Two cropped evidence screenshots and a ZIP archive are prepared locally; PNG binaries remain pending repository publication.
+
