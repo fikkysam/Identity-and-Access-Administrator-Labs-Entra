@@ -1,6 +1,6 @@
 # Lab Progress Tracker
 
-**Overall status:** 18 / 26 completed  
+**Overall status:** 19 / 26 completed  
 **Status definitions:** Planned → In Progress → Implemented → Validated → Completed
 
 A lab is counted as completed after its implementation or documented adaptation has been tested and its outcome validated. Evidence publication status is recorded separately where applicable.
@@ -26,7 +26,7 @@ A lab is counted as completed after its implementation or documented adaptation 
 | 17 | Configure an Enterprise App | Completed (GitHub Enterprise Cloud gallery application created; Debbie O assigned; Entra-to-GitHub SAML configuration tested successfully; SAML enabled in GitHub Enterprise; screenshot binaries still require repository publication) |
 | 18 | Configure an Enterprise App | Completed (GitHub Enterprise Cloud – Enterprise Account created in Entra; Debbie O and administrator account assigned; both assignments verified in Users and groups) |
 | 19 | Grant Tenant-Wide Admin Consent to an Application | Completed (admin consent completed through App registrations and Enterprise apps for Demo app; confirmed by user) |
-| 20 | Create and Manage a Catalog of Resources in Microsoft Entra Entitlement Management | Planned |
+| 20 | Create and Manage a Catalog of Resources in Microsoft Entra Entitlement Management | Completed (Marketing catalog created and enabled; resources added; Debbie O verified as catalog owner; weekly guest access review created with auto-apply and remove-access settings; catalog retained) |
 | 21 | Add Terms of Use and Acceptance Reporting | Planned |
 | 22 | Manage the Lifecycle of External Users in Microsoft Entra Identity Governance Settings | Planned |
 | 23 | Creating Access Reviews for Internal and External Users | Planned |
@@ -42,3 +42,4 @@ A lab is counted as completed after its implementation or documented adaptation 
 - Lab 17 SAML screenshots were reviewed in the guided conversation; sanitized PNG files still need to be added to the Lab 17 screenshots folder. The recovery-code screenshot must not be published.
 - Lab 18 enterprise application screenshots were reviewed in the guided conversation and indexed in the Lab 18 screenshot README; PNG binaries still need to be uploaded to GitHub.
 - Lab 19 admin-consent exercise completed; all three screenshot PNGs are now published in the Lab 19 `screenshots/` folder and indexed in its README.\n
+- Lab 20 catalog exercise completed and documented. Screenshot evidence index created; screenshot PNG publication status is tracked separately in the Lab 20 folder.
