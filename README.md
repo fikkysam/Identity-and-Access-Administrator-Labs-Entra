@@ -96,6 +96,19 @@ Configured Google as an external identity provider in Microsoft Entra ID and val
 
 See the [Lab 06 implementation and troubleshooting record](./Module-01-Identity-Management/Lab-06-add-a-federated-identity-provider/README.md). The selected 15-image evidence package has been published in the lab's `screenshots/` folder, with an evidence index explaining each screenshot. **Status: Completed.**
 
+## Project — Terms of Use and Acceptance Reporting
+
+Created a Microsoft Entra Terms of Use policy and integrated it with Conditional Access in the non-production tenant.
+
+- Used **Jones** and **Lami** as test identities because the Microsoft sample account Adele Vance was not available; excluded the administrator account from the user assignment.
+- Configured the English Terms of Use document, required users to expand the document, and configured monthly consent expiration.
+- Configured the Conditional Access grant control to require the **Use agreement** Terms of Use; both test users received the prompt and accepted the initial agreement.
+- Reviewed the accepted-consent report and Terms of Use audit events, then verified the organization's notice from the My Account experience.
+- Uploaded an updated document version with **Require re-accept** enabled; verified Jones's second acceptance record and successful audit event. Lami's reacceptance after the update was not separately tested.
+- Published the implementation record, screenshot evidence index, and sanitized consent CSV. The 17 redacted screenshot PNGs are prepared locally and remain pending repository publication.
+
+See the [Lab 21 implementation record](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/screenshots/README.md). **Status: Validated; screenshot publication pending.**
+
 ## Documentation
 - [Architecture](./ARCHITECTURE.md)
 - [Progress tracker](./PROGRESS.md)
