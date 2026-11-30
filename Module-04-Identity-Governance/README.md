@@ -16,11 +16,11 @@ See the individual lab folders for Microsoft instructions and implementation rec
 
 ## Lab 22 – Manage the Lifecycle of External Users
 
-[Implementation record](./Lab-22-manage-the-lifecycle-of-external-users/README.md) documents the external-user lifecycle controls: remove external users, block sign-in after the final access-package assignment ends, and set the removal delay to zero days. The saved configuration was verified as **Enabled**. The screenshot evidence index is included; PNG binaries are prepared locally and remain pending repository publication.
+[Implementation record](./Lab-22-manage-the-lifecycle-of-external-users/README.md) documents the external-user lifecycle controls: remove external users, block sign-in after the final access-package assignment ends, and set the removal delay to zero days. The saved configuration was verified as **Enabled**. The two evidence PNG screenshots are published at the lab folder root, and the screenshot evidence index is included. **Status: Completed.**
 
 ## Lab 23 – Creating Access Reviews for Internal and External Users
 
-[Implementation record](./Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) documents creation of two internal group access reviews using the Resource review template, Lami as reviewer, a 3-day duration, and annual recurrence. The requested sample group and reviewer were unavailable, so tenant-available alternatives were used. Both created review entries were verified as **Not started**. The screenshot index is published; PNG binaries and the ZIP archive are prepared locally and pending repository upload. See the lab's [screenshot evidence index](./Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md).
+[Implementation record](./Lab-23-creating-access-reviews-for-internal-and-external-users/README.md) documents creation of two internal group access reviews using the Resource review template, Lami as reviewer, a 3-day duration, and annual recurrence. The requested sample group and reviewer were unavailable, so tenant-available alternatives were used. Both created review entries were verified as **Not started**. All four evidence PNG screenshots are published at the lab folder root, and the screenshot index is published. **Status: Completed.** See the lab's [screenshot evidence index](./Lab-23-creating-access-reviews-for-internal-and-external-users/screenshots/README.md).
 
 ## Lab 24 – Configure Privileged Identity Management for Microsoft Entra Roles
 
