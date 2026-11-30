@@ -73,6 +73,17 @@ The role assignment was created at Directory scope. The restricted-scope option 
 - Do not publish credentials, tokens, or sensitive tenant data in evidence.
 
 ## Evidence
-Screenshots captured during the guided lab show the role assignment settings, notification settings, assignment notification, eligible role, activation request, scheduled request confirmation, approval request, activated assignment, and final removal verification. The evidence index is maintained in the adjacent `screenshots/README.md`.
+The curated evidence package contains **8 selected screenshots** covering the essential lifecycle without duplicate or repetitive views:
+
+1. Compliance Administrator role assignment settings.
+2. jones's eligible Compliance Administrator assignment.
+3. Two-hour activation duration and justification.
+4. Confirmation that the activation request was scheduled.
+5. Administrator approval request details.
+6. jones's activated Compliance Administrator assignment.
+7. Confirmation prompt to remove the eligible assignment.
+8. Final verification that the assignment was removed and no active assignment remained.
+
+The eight selected images are listed in the adjacent `screenshots/README.md`. The ZIP archive is prepared locally; the PNG binaries have not yet been uploaded to this repository.
 
 **Status: Completed.**
