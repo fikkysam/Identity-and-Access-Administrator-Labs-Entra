@@ -109,6 +109,19 @@ Created a Microsoft Entra Terms of Use policy and integrated it with Conditional
 
 See the [Lab 21 implementation record](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-21-add-terms-of-use-and-acceptance-reporting/screenshots/README.md). **Status: Validated; screenshot publication pending.**
 
+
+## Project — External User Lifecycle Management
+
+Configured the Microsoft Entra Identity Governance lifecycle controls that govern external users invited through access-package requests after their final access-package assignment ends.
+
+- Enabled **Remove external user**.
+- Enabled **Block external user from signing in to directory**.
+- Set **Number of days before removing external user from directory** to **0**.
+- Saved the configuration and verified that the **Lifecycle of external users** control-configuration card displayed **Enabled**.
+- Published the implementation record and screenshot evidence index. Two redacted/cropped screenshots and a ZIP evidence package are prepared locally; the PNG binaries remain pending repository publication.
+
+See the [Lab 22 implementation record](./Module-04-Identity-Governance/Lab-22-manage-the-lifecycle-of-external-users/README.md) and [screenshot evidence index](./Module-04-Identity-Governance/Lab-22-manage-the-lifecycle-of-external-users/screenshots/README.md). **Status: Validated; screenshot publication pending.**
+
 ## Documentation
 - [Architecture](./ARCHITECTURE.md)
 - [Progress tracker](./PROGRESS.md)
